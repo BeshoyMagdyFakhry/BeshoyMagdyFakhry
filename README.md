@@ -8,6 +8,10 @@
   Learning, building projects, and improving my programming skills one step at a time.
 </p>
 
+## About Me
+
+I'm a computer science student interested in software development. I enjoy building projects to practice what I learn and develop my programming skills.
+
 ## Featured Projects
 
 | Project | What it does |
@@ -17,7 +21,7 @@
 
 ## Technical Toolkit
 
-- **Language:** C++
+- **Languages:** C++, HTML, CSS
 - **Concepts:** Object-oriented programming, programming fundamentals
 - **Library:** C++ Standard Library
 
@@ -26,7 +30,3 @@
 - Web development
 - Game development
 - Problem solving
-
-## About Me
-
-I'm a computer science student interested in software development. I enjoy building projects to practice what I learn and develop my programming skills.
