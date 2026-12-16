@@ -16,8 +16,8 @@ I'm a computer science student interested in software development. I enjoy build
 
 | Project | What it does |
 |---|---|
-| [Store System](https://github.com/BeshoyMagdyFakhry/Store-System) | A console-based C++ application for managing products, customers, inventory, and sales. |
-| [Bank Account System](https://github.com/BeshoyMagdyFakhry/Bank-Account-System) | A console-based C++ banking application for practicing object-oriented programming. |
+| [Store System](https://github.com/BeshoyMagdyFakhry/Store-System) | A store manager with separate admin and customer logins, product and customer records, and multi-item sales that check stock and print numbered timestamped inovices. |
+| [Bank Account System](https://github.com/BeshoyMagdyFakhry/Bank-Account-System) | A banking app built on an "Account" base class with "SavingAccount" and "CheckingAccount" subclasses. Handeles deposits, withdrawls, transfers between accounts, and interest calculation. |
 
 ## Technical Toolkit
 
