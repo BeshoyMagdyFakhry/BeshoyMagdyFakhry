@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Beshoy 👋
 
-<!--
-**BeshoyMagdyFakhry/BeshoyMagdyFakhry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a computer science student learning C++ and building projects with object-oriented programming.
 
-Here are some ideas to get you started:
+**Working with:** C++, object-oriented programming, and the C++ standard library.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- [Store System](https://github.com/BeshoyMagdyFakhry/Store-System)
+- [Bank Account System](https://github.com/BeshoyMagdyFakhry/Bank-Account-System)
+
+## Currently learning
+
+- Web development
+- Game development
