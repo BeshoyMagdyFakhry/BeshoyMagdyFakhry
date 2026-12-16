@@ -1,15 +1,32 @@
-# Hi, I'm Beshoy 👋
+<h1 align="center">Beshoy Magdy Fakhry</h1>
 
-I'm a computer science student learning C++ and building projects with object-oriented programming.
+<p align="center">
+  <strong>Computer Science Student | C++ | Object-Oriented Programming</strong>
+</p>
 
-**Working with:** C++, object-oriented programming, and the C++ standard library.
+<p align="center">
+  Learning, building projects, and improving my programming skills one step at a time.
+</p>
 
-## Projects
+## Featured Projects
 
-- [Store System](https://github.com/BeshoyMagdyFakhry/Store-System)
-- [Bank Account System](https://github.com/BeshoyMagdyFakhry/Bank-Account-System)
+| Project | What it does |
+|---|---|
+| [Store System](https://github.com/BeshoyMagdyFakhry/Store-System) | A console-based C++ application for managing products, customers, inventory, and sales. |
+| [Bank Account System](https://github.com/BeshoyMagdyFakhry/Bank-Account-System) | A console-based C++ banking application for practicing object-oriented programming. |
 
-## Currently learning
+## Technical Toolkit
+
+- **Language:** C++
+- **Concepts:** Object-oriented programming, programming fundamentals
+- **Library:** C++ Standard Library
+
+## Currently Learning
 
 - Web development
 - Game development
+- Problem solving
+
+## About Me
+
+I'm a computer science student interested in software development. I enjoy building projects to practice what I learn and develop my programming skills.
